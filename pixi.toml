@@ -14,3 +14,6 @@ python = "3.10.*"
 summerepi2 = { git = "https://github.com/monash-emu/summer2gen.git", rev = "aad6d4b414db2dbf81ea64e8aece5e0c6cdaa425" }
 pandas = ">=2.3.3, <3"
 jupyterlab = ">=4.5.5, <5"
+matplotlib = ">=3.10.8, <4"
+estival = ">=0.5.2, <0.6"
+nevergrad = ">=1.0.12, <2"
